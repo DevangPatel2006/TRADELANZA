@@ -1,4 +1,5 @@
 import fs from "fs";
+import os from "os";
 import path from "path";
 import { DatabaseSync } from "node:sqlite";
 
@@ -176,9 +177,17 @@ export function initDbSchema(db: DatabaseSync): void {
 export function getDb(): DatabaseSync {
   if (dbInstance) return dbInstance;
 
-  const dataDir = path.join(process.cwd(), "data");
-  if (!fs.existsSync(dataDir)) {
-    fs.mkdirSync(dataDir, { recursive: true });
+  let dataDir = process.env.DATA_DIR || path.join(process.cwd(), "data");
+  try {
+    if (!fs.existsSync(dataDir)) {
+      fs.mkdirSync(dataDir, { recursive: true });
+    }
+    fs.accessSync(dataDir, fs.constants.W_OK);
+  } catch {
+    dataDir = path.join(os.tmpdir(), "traderlanza-data");
+    if (!fs.existsSync(dataDir)) {
+      fs.mkdirSync(dataDir, { recursive: true });
+    }
   }
   const dbPath = path.join(dataDir, "traderlanza.db");
   const db = new DatabaseSync(dbPath);
