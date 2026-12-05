@@ -24,7 +24,7 @@ export interface NewsProvider {
 }
 
 const rssParser = new Parser({
-  timeout: 7000,
+  timeout: 3500,
   headers: {
     "User-Agent": "TraderLanza-Intelligence-Terminal/1.0",
   },
@@ -82,7 +82,7 @@ export class GdeltNewsProvider implements NewsProvider {
         q
       )}&mode=ArtList&maxrecords=25&format=json&sort=DateDesc`;
       const controller = new AbortController();
-      const timer = setTimeout(() => controller.abort(), 7500);
+      const timer = setTimeout(() => controller.abort(), 3500);
       const res = await fetch(url, { signal: controller.signal, cache: "no-store" });
       clearTimeout(timer);
       if (!res.ok) return items;

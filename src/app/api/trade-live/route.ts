@@ -4,6 +4,7 @@ import { analyzeInstrument } from "@/lib/services/intelligenceService";
 import type { Timeframe } from "@/types/trading";
 
 export const dynamic = "force-dynamic";
+export const maxDuration = 60;
 
 const TRADE_INSTRUMENTS = [
   { symbol: "BTC/USDT", displayName: "Bitcoin" },

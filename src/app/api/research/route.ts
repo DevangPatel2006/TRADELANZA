@@ -9,6 +9,7 @@ import {
 import type { Timeframe } from "@/types/trading";
 
 export const dynamic = "force-dynamic";
+export const maxDuration = 60;
 
 async function runGeminiDeepResearch(prompt: string): Promise<{
   provider: string;

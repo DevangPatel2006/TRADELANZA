@@ -51,7 +51,7 @@ function toYahooTicker(symbol: string): string | null {
   return s;
 }
 
-async function fetchJsonWithTimeout(url: string, timeoutMs = 7500): Promise<unknown> {
+async function fetchJsonWithTimeout(url: string, timeoutMs = 3500): Promise<unknown> {
   return withExponentialBackoff(
     async () => {
       const controller = new AbortController();
@@ -70,7 +70,7 @@ async function fetchJsonWithTimeout(url: string, timeoutMs = 7500): Promise<unkn
         clearTimeout(timer);
       }
     },
-    { retries: 1, baseDelayMs: 250, label: url.split("?")[0] }
+    { retries: 0, baseDelayMs: 200, label: url.split("?")[0] }
   );
 }
 
