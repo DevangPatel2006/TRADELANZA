@@ -80,14 +80,9 @@ export default function LiveNewsPage() {
   return (
     <div className="space-y-5">
       <div className="flex flex-wrap items-center justify-between gap-3">
-        <div>
-          <div className="flex items-center gap-2">
-            <span className="h-2 w-2 rounded-full bg-[#10B981] animate-pulse" />
-            <h1 className="text-lg sm:text-xl font-semibold text-[#E6EBF2]">Live Market News</h1>
-          </div>
-          <p className="text-xs text-[#8B95A7] mt-0.5">
-            Real-time streams only (Finnhub, Decrypt, Cointelegraph, CNBC, MarketWatch, Federal Reserve, FXStreet). Delayed feeds excluded.
-          </p>
+        <div className="flex items-center gap-2">
+          <span className="h-2 w-2 rounded-full bg-[#10B981] animate-pulse" />
+          <h1 className="text-lg sm:text-xl font-semibold text-[#E6EBF2]">Live Market News</h1>
         </div>
 
         <div className="flex items-center gap-2">

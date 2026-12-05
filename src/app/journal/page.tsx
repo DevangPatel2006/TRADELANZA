@@ -131,14 +131,9 @@ export default function TradingJournalPage() {
     <div className="space-y-4">
       <div className="pb-3 border-b border-[#1E2532] flex items-center gap-2">
         <BookOpen className="h-5 w-5 text-[#10B981]" />
-        <div>
-          <h1 className="text-base sm:text-lg font-semibold text-[#E6EBF2]">
-            Personal Trading Journal & AI Attribution
-          </h1>
-          <p className="text-xs text-[#8B95A7]">
-            Log manual trades or save AI recommendations, track R-multiples, drawdown, and compare AI signals vs discretionary execution.
-          </p>
-        </div>
+        <h1 className="text-base sm:text-lg font-semibold text-[#E6EBF2]">
+          Trading Journal
+        </h1>
       </div>
 
       {/* Analytics Overview */}

@@ -51,14 +51,9 @@ export default function EconomicCalendarPage() {
       <div className="flex flex-wrap items-center justify-between gap-3 pb-3 border-b border-[#1E2532]">
         <div className="flex items-center gap-2">
           <Calendar className="h-5 w-5 text-[#F59E0B]" />
-          <div>
-            <h1 className="text-base sm:text-lg font-semibold text-[#E6EBF2]">
-              Economic & Macro Calendar
-            </h1>
-            <p className="text-xs text-[#8B95A7]">
-              CPI, PCE, NFP, FOMC, GDP, Unemployment & Central Bank announcements converted to your timezone.
-            </p>
-          </div>
+          <h1 className="text-base sm:text-lg font-semibold text-[#E6EBF2]">
+            Economic &amp; Macro Calendar
+          </h1>
         </div>
 
         <div className="flex items-center gap-2 text-xs">

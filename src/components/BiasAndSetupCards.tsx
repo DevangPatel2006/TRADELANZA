@@ -407,7 +407,6 @@ export function TradeSetupCard({
               <span>Out-of-Sample Win Rate: {hv.outOfSampleWinRatePct}%</span>
             )}
           </div>
-          <p className="text-[10px] text-[#64748B] italic">{hv.evidenceDisclaimer}</p>
         </div>
       )}
 

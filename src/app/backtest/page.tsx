@@ -108,14 +108,9 @@ export default function BacktestingLabPage() {
     <div className="space-y-4">
       <div className="pb-3 border-b border-[#1E2532] flex items-center gap-2">
         <FlaskConical className="h-5 w-5 text-[#38BDF8]" />
-        <div>
-          <h1 className="text-base sm:text-lg font-semibold text-[#E6EBF2]">
-            Quantitative Backtesting Lab
-          </h1>
-          <p className="text-xs text-[#8B95A7]">
-            Test strategies on historical OHLCV with causal next-bar execution, realistic fees & slippage, and In-Sample vs Out-of-Sample validation.
-          </p>
-        </div>
+        <h1 className="text-base sm:text-lg font-semibold text-[#E6EBF2]">
+          Backtesting Lab
+        </h1>
       </div>
 
       {/* Config Form */}

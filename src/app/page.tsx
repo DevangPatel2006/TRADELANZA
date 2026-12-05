@@ -130,14 +130,9 @@ export default function PulseDashboardPage() {
     <div className="space-y-6">
       {/* Header */}
       <div className="flex items-center justify-between gap-3">
-        <div>
-          <h1 className="text-lg sm:text-xl font-semibold tracking-tight text-[#E6EBF2]">
-            Market Pulse
-          </h1>
-          <p className="text-xs text-[#8B95A7] mt-0.5">
-            Live prices, AI market verdict, and real-time breaking news.
-          </p>
-        </div>
+        <h1 className="text-lg sm:text-xl font-semibold tracking-tight text-[#E6EBF2]">
+          Market Pulse
+        </h1>
 
         <button
           type="button"

@@ -45,14 +45,9 @@ export default function CryptoIntelligencePage() {
     <div className="space-y-4">
       <div className="pb-3 border-b border-[#1E2532] flex items-center gap-2">
         <Coins className="h-5 w-5 text-[#10B981]" />
-        <div>
-          <h1 className="text-base sm:text-lg font-semibold text-[#E6EBF2]">
-            Crypto Intelligence Module
-          </h1>
-          <p className="text-xs text-[#8B95A7]">
-            Global market cap, BTC dominance, perpetual funding & open interest (where exposed), separate BTC & ETH intelligence reports, and ETF/regulatory news.
-          </p>
-        </div>
+        <h1 className="text-base sm:text-lg font-semibold text-[#E6EBF2]">
+          Crypto Intelligence
+        </h1>
       </div>
 
       {/* Global Crypto Metrics */}

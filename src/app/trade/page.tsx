@@ -84,14 +84,9 @@ export default function LiveTradePage() {
     <div className="space-y-5">
       {/* Header */}
       <div className="flex flex-wrap items-center justify-between gap-3">
-        <div>
-          <h1 className="text-lg sm:text-xl font-semibold tracking-tight text-[#E6EBF2]">
-            Live Trade Setups &amp; Past Accuracy
-          </h1>
-          <p className="text-xs text-[#8B95A7] mt-0.5">
-            100% live exchange candles &amp; causal historical validation (up to 2,000 real bars). Zero dummy signals.
-          </p>
-        </div>
+        <h1 className="text-lg sm:text-xl font-semibold tracking-tight text-[#E6EBF2]">
+          Live Trade Setups &amp; Past Accuracy
+        </h1>
 
         <div className="flex flex-wrap items-center gap-2">
           <div className="flex items-center gap-1 rounded-full border border-white/[0.08] bg-[#0E1219] p-1">
@@ -126,8 +121,8 @@ export default function LiveTradePage() {
         <div className="flex items-start gap-2.5 rounded-2xl border border-[#F59E0B]/40 bg-[#F59E0B]/10 p-3.5 text-xs text-[#FCD34D]">
           <AlertTriangle className="h-4 w-4 shrink-0 mt-0.5 text-[#F59E0B]" />
           <div>
-            <strong>Upcoming High-Impact Macro Risk:</strong> {imminentMacro.title} at{" "}
-            {new Date(imminentMacro.date).toLocaleString()}. Confirm stops and spread before entering.
+            <strong>High-Impact Macro Event:</strong> {imminentMacro.title} —{" "}
+            {new Date(imminentMacro.date).toLocaleString()}
           </div>
         </div>
       )}
@@ -299,8 +294,8 @@ export default function LiveTradePage() {
                     </div>
 
                     {hv.lowSampleSize && (
-                      <div className="rounded-lg border border-[#F59E0B]/35 bg-[#F59E0B]/10 px-2.5 py-1.5 text-[11px] text-[#FCD34D]">
-                        Low sample size (n={hv.totalOccurrences} &lt; 20). Treat accuracy as noisy evidence.
+                      <div className="rounded-lg border border-[#F59E0B]/35 bg-[#F59E0B]/10 px-2.5 py-1 text-[11px] font-mono text-[#FCD34D]">
+                        Low sample (n={hv.totalOccurrences})
                       </div>
                     )}
 
@@ -409,11 +404,6 @@ export default function LiveTradePage() {
           })}
         </div>
       )}
-
-      {/* Real-Money Risk Disclaimer */}
-      <p className="text-[11px] text-[#64748B] text-center pt-2">
-        All historical profitability &amp; accuracy figures are computed causally from real exchange OHLCV bars (including 0.06% fee + 0.03% slippage per side, zero look-ahead). Past accuracy is empirical evidence, not a guarantee of future trade results. Always verify live price and spread on your broker before placing real-money orders.
-      </p>
     </div>
   );
 }

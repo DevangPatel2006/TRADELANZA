@@ -37,14 +37,9 @@ export default function GoldIntelligencePage() {
     <div className="space-y-4">
       <div className="pb-3 border-b border-[#1E2532] flex items-center gap-2">
         <ShieldAlert className="h-5 w-5 text-[#F59E0B]" />
-        <div>
-          <h1 className="text-base sm:text-lg font-semibold text-[#E6EBF2]">
-            Gold (XAU/USD) Macro & Intelligence Module
-          </h1>
-          <p className="text-xs text-[#8B95A7]">
-            Live XAU/USD, US Dollar Index (DXY), Treasury yields, empirical 30-day correlations, FOMC/CPI/PCE/NFP calendar, and central bank & geopolitical catalysts.
-          </p>
-        </div>
+        <h1 className="text-base sm:text-lg font-semibold text-[#E6EBF2]">
+          Gold (XAU/USD) Intelligence
+        </h1>
       </div>
 
       {/* Macro Metrics Grid */}

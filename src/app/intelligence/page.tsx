@@ -82,16 +82,11 @@ export default function DeepAIResearchPage() {
   return (
     <div className="space-y-5">
       <div className="flex flex-wrap items-center justify-between gap-3">
-        <div>
-          <div className="flex items-center gap-2">
-            <BrainCircuit className="h-5 w-5 text-[#10B981]" />
-            <h1 className="text-lg sm:text-xl font-semibold text-[#E6EBF2]">
-              Deep Research AI
-            </h1>
-          </div>
-          <p className="text-xs text-[#8B95A7] mt-0.5">
-            Synthesizes live prices, multi-timeframe structure, live news, macro drivers, and historical setup stats. Zero fabricated numbers.
-          </p>
+        <div className="flex items-center gap-2">
+          <BrainCircuit className="h-5 w-5 text-[#10B981]" />
+          <h1 className="text-lg sm:text-xl font-semibold text-[#E6EBF2]">
+            Deep Research AI
+          </h1>
         </div>
 
         <div className="flex items-center gap-2">

@@ -51,12 +51,7 @@ export default function WatchlistPage() {
       <div className="flex flex-wrap items-center justify-between gap-3 pb-3 border-b border-[#1E2532]">
         <div className="flex items-center gap-2">
           <Bookmark className="h-5 w-5 text-[#10B981]" />
-          <div>
-            <h1 className="text-base sm:text-lg font-semibold text-[#E6EBF2]">Watchlist</h1>
-            <p className="text-xs text-[#8B95A7]">
-              Manage monitored crypto & gold instruments with real-time freshness status and quick setup inspection.
-            </p>
-          </div>
+          <h1 className="text-base sm:text-lg font-semibold text-[#E6EBF2]">Watchlist</h1>
         </div>
 
         <form onSubmit={handleAdd} className="flex items-center gap-2">

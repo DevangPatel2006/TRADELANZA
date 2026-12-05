@@ -92,14 +92,9 @@ export default function SettingsPage() {
     <div className="space-y-4">
       <div className="pb-3 border-b border-[#1E2532] flex items-center gap-2">
         <SettingsIcon className="h-5 w-5 text-[#10B981]" />
-        <div>
-          <h1 className="text-base sm:text-lg font-semibold text-[#E6EBF2]">
-            Terminal Settings, Strategy Template &amp; Security
-          </h1>
-          <p className="text-xs text-[#8B95A7]">
-            Configure EMA parameters, R:R rules, overtrading guards, timezone, theme, API providers, and authentication.
-          </p>
-        </div>
+        <h1 className="text-base sm:text-lg font-semibold text-[#E6EBF2]">
+          Settings &amp; Security
+        </h1>
       </div>
 
       <div className="grid grid-cols-1 xl:grid-cols-12 gap-4">
@@ -369,9 +364,6 @@ export default function SettingsPage() {
                 </div>
               ))}
             </div>
-            <p className="text-[10px] text-[#64748B]">
-              Keys live strictly in server environment variables (.env.local) and are never exposed to browser JavaScript.
-            </p>
           </div>
 
           {/* Audit Logs */}

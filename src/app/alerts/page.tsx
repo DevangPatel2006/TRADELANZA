@@ -88,14 +88,9 @@ export default function AlertsAndSettingsPage() {
       <div className="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-[#1E2532]">
         <div className="flex items-center gap-2">
           <Bell className="h-5 w-5 text-[#F59E0B]" />
-          <div>
-            <h1 className="text-base sm:text-lg font-semibold text-[#E6EBF2]">
-              Live Alerts & Notification Center
-            </h1>
-            <p className="text-xs text-[#8B95A7]">
-              Deduplicated trade, macro, news, and volatility alerts with browser, Telegram, and email webhook channels.
-            </p>
-          </div>
+          <h1 className="text-base sm:text-lg font-semibold text-[#E6EBF2]">
+            Live Alerts &amp; Notifications
+          </h1>
         </div>
 
         <button
